@@ -1,0 +1,1 @@
+{"uuid":"739d19b2-2b3f-4bdc-ba9b-57f48bd45e0a","name":"com.automatizacion.tests.LonginTest","children":["087a8b6a-7e05-4c6e-a985-99ef18905737"],"befores":[{"name":"setupClass","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1754080673019,"stop":1754080676321}],"afters":[],"start":1754080672973,"stop":1754080678410}
